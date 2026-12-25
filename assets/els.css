@@ -291,3 +291,17 @@ footer.ftr{background:var(--em-900);color:rgba(255,255,255,.78);border-top:4px s
 .sample{background:var(--em-800)}
 .els-vac{background:repeating-linear-gradient(115deg,rgba(255,255,255,.03) 0 1px,transparent 1px 34px),linear-gradient(100deg,#0F5C4A 0%,#14664F 50%,#1B7259 100%)}
 .cards.four{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+
+/* Ausschreibungen auf vakanzen.html */
+.els-jobs{display:grid;gap:24px}
+.els-job{gap:16px;padding:clamp(22px,3vw,34px);scroll-margin-top:84px}
+.els-job .eyebrow{margin:0;font-size:12.5px;color:var(--gold-dk)}
+.els-job h3{margin:0;font-size:clamp(25px,2.6vw,30px)}
+.els-job-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 32px}
+.els-job h4{margin:0 0 8px;font-size:15px;font-weight:600;color:var(--ink)}
+.els-job-cols ul{margin:0;padding-left:18px;color:var(--text);font-size:15px}
+.els-job-cols li+li{margin-top:4px}
+.els-job-hint{margin-top:10px}
+.els-pool{margin-top:24px;gap:14px;background:var(--tint);padding:clamp(22px,3vw,34px)}
+.sec-paper .els-pool{background:var(--tint)}
+.els-job-note{margin-top:24px;color:var(--text);font-size:15px}
