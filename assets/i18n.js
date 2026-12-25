@@ -469,7 +469,6 @@
     "Kontakt": "Contact",
     // vakanzen.html – Ausschreibungen
     "Klassische Aufgaben wie Postein- und ‑ausgang einschließlich beA sowie Fristennotierung und ‑kontrolle": "Classic tasks such as incoming and outgoing mail, including beA (the lawyers’ electronic mailbox), and recording and monitoring deadlines",
-    "Unterstützung bei der Durchführung von Zwangsvollstreckungen": "Support with enforcement proceedings",
     "Erledigung der Korrespondenz in deutscher und englischer Sprache": "Handling correspondence in German and English",
     "Erstellung von Honorarabrechnungen sowie Gebührenrechnungen nach RVG": "Preparing fee statements and invoices under the German Lawyers’ Remuneration Act (RVG)",
     "Erfolgreich abgeschlossene Ausbildung als Rechtsanwalts- oder Notariatsfachangestellte:r": "Successfully completed training as a lawyer’s or notary’s assistant (Rechtsanwalts-/Notariatsfachangestellte:r)",
